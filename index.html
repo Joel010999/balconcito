@@ -195,7 +195,6 @@ main .luces i:nth-child(5){left:84%;top:73%}
 main .cita blockquote{margin:0 auto;max-width:20ch;font-family:var(--serif);font-size:clamp(1.9rem,5.4vw,3.6rem);line-height:1.18;text-wrap:balance;text-shadow:0 2px 24px rgba(0,0,0,.55)}
 main .cita p{margin:1.6rem auto 0;font-size:1.2rem;max-width:40ch;color:var(--llama)}
 
-/* MENÚ */
 /* OPINIONES: cinta con reseñas de Google */
 main .resenas{padding-top:clamp(1rem,3vw,2.5rem);overflow:hidden}
 main .resenas-cabecera{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 2rem;margin-bottom:2.2rem}
@@ -216,16 +215,11 @@ main .cinta cite{font-style:normal;font-size:1rem;color:var(--humo)}
 @keyframes cinta{to{transform:translateX(-50%)}}
 
 main .menu{text-align:center}
-main .carta{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:clamp(1rem,3vw,2rem);margin-top:clamp(1.5rem,4vw,2.5rem);list-style:none;padding:0}
-main .carta a{
-  display:block;margin:0;border:1px solid rgba(255,219,176,.3);border-radius:.75rem;overflow:hidden;
-  transition:transform 260ms var(--sale),border-color 260ms ease;
+main .promocion{
+  display:block;width:min(100%,36rem);margin-inline:auto;
+  border-radius:.75rem;overflow:hidden;
 }
-main .carta img{width:100%;height:auto}
-@media (hover:hover) and (pointer:fine){
-  main .carta a:hover{transform:translateY(-6px);border-color:rgba(255,219,176,.6)}
-}
-main .carta a:active{transform:scale(.98)}
+main .promocion img{display:block;width:100%;height:auto}
 main .horarios{margin-top:clamp(3rem,8vw,5rem)}
 main .horarios h3{font-size:clamp(1.6rem,3.4vw,2.2rem);color:var(--crema)}
 main .horarios .dias{margin:.6rem auto .9rem;color:var(--humo);font-size:1rem;max-width:none}
@@ -398,7 +392,7 @@ main .galeria-pista .tactil{display:none}
     <p class="lema">Tradición, calidad y pasión desde 1990</p>
     <div class="acciones">
       <a class="btn" href="#historia">Conocé nuestra historia</a>
-      <a class="btn ghost" href="#menu">Ver el menú</a>
+      <a class="btn ghost" href="#menu">Ver la promo</a>
     </div>
   </div>
 </header>
@@ -494,11 +488,9 @@ main .galeria-pista .tactil{display:none}
 
 <section class="menu" id="menu">
   <div class="wrap">
-    <h2 data-r>Nuestra carta</h2>
-    <ul class="carta" data-r>
-      <li><a href="assets/carta-1.png" target="_blank" rel="noopener"><img src="assets/carta-1.png" width="1080" height="1350" loading="lazy" decoding="async" alt="Carta: pizzas Caserita, Fugazzeta, Napolitana y Choclo con precios"></a></li>
-      <li><a href="assets/carta-2.png" target="_blank" rel="noopener"><img src="assets/carta-2.png" width="1080" height="1350" loading="lazy" decoding="async" alt="Carta: pizzas de Jamón cocido, Roquefort, Atún, Calabresa, Ternera y Jamón crudo con precios"></a></li>
-    </ul>
+    <a class="promocion" href="assets/promo-pizzeada.png" target="_blank" rel="noopener" data-r>
+      <img src="assets/promo-pizzeada.png" width="941" height="1672" loading="lazy" decoding="async" alt="Armá tu pizzeada con un descuento. Elegí tus variedades, contanos cuántos son y pedí la cartilla por WhatsApp al 3863 694663.">
+    </a>
     <div class="horarios" data-r>
       <h3>Horarios de atención</h3>
       <p class="dias">Lunes a domingo</p>
